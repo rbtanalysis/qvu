@@ -1,0 +1,62 @@
+@import "qvu-theme.css";
+
+.tree-view {
+    height: calc(100% - 60px);
+    margin-top: 3px;
+    overflow: auto;
+}
+
+.tree-view {
+  font-size: var(--default-font-size);
+  padding: 10px;
+  white-space: nowrap;
+}
+
+.tree-view .tree,
+.tree-view .tree-node,
+.tree-view .tree-node-group {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tree-view .tree-branch-wrapper,
+.tree-view .tree-node__leaf {
+  outline: none;
+}
+
+.tree-view .tree-node {
+  cursor: pointer;
+}
+
+.tree-view .tree-node .name:hover {
+  background: var(--default-background-color);
+}
+
+.tree-view .tree-node--focused .name {
+  background: var(--default-background-color);
+}
+
+.tree-view .tree-node {
+  display: inline-block;
+}
+
+.tree-view .tree-view-icon {
+  margin: 0 5px;
+  vertical-align: middle;
+}
+
+.tree-view button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.tree-view .arrow {
+  margin-left: 5px;
+  vertical-align: middle;
+}
+
+.tree-view .arrow--open {
+  transform: rotate(90deg);
+}
